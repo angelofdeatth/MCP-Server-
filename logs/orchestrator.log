@@ -1,0 +1,42 @@
+2026-06-25 14:18:05.844 | INFO     | core.orchestrator:__init__:26 - Оркестратор инициализирован
+2026-06-25 14:18:05.846 | INFO     | core.mcp_server:__init__:33 - MCP-сервер инициализирован
+2026-06-25 14:18:05.846 | INFO     | core.tool_registry:register_tool:17 - Зарегистрирован инструмент: analyst
+2026-06-25 14:18:05.846 | INFO     | core.mcp_server:register_agent_tools:96 - Агент 'analyst' зарегистрирован как инструмент
+2026-06-25 14:18:05.846 | INFO     | core.tool_registry:register_tool:17 - Зарегистрирован инструмент: developer
+2026-06-25 14:18:05.846 | INFO     | core.mcp_server:register_agent_tools:96 - Агент 'developer' зарегистрирован как инструмент
+2026-06-25 14:18:05.847 | INFO     | core.tool_registry:register_tool:17 - Зарегистрирован инструмент: tester
+2026-06-25 14:18:05.847 | INFO     | core.mcp_server:register_agent_tools:96 - Агент 'tester' зарегистрирован как инструмент
+2026-06-25 14:18:05.847 | INFO     | __main__:main:29 - Сервер запущен на http://0.0.0.0:8000
+2026-06-25 14:18:05.847 | INFO     | __main__:main:30 - Доступные эндпоинты:
+2026-06-25 14:18:05.847 | INFO     | __main__:main:31 -   GET  /          - Информация о сервере
+2026-06-25 14:18:05.847 | INFO     | __main__:main:32 -   GET  /tools     - Список доступных инструментов
+2026-06-25 14:18:05.847 | INFO     | __main__:main:33 -   POST /mcp       - MCP-протокол (универсальный)
+2026-06-25 14:18:05.847 | INFO     | __main__:main:34 -   POST /task      - Отправка задачи оркестратору
+2026-06-25 14:19:46.138 | INFO     | core.orchestrator:__init__:26 - Оркестратор инициализирован
+2026-06-25 14:19:46.139 | INFO     | core.mcp_server:__init__:33 - MCP-сервер инициализирован
+2026-06-25 14:19:46.140 | INFO     | core.tool_registry:register_tool:17 - Зарегистрирован инструмент: analyst
+2026-06-25 14:19:46.140 | INFO     | core.mcp_server:register_agent_tools:96 - Агент 'analyst' зарегистрирован как инструмент
+2026-06-25 14:19:46.140 | INFO     | core.tool_registry:register_tool:17 - Зарегистрирован инструмент: developer
+2026-06-25 14:19:46.140 | INFO     | core.mcp_server:register_agent_tools:96 - Агент 'developer' зарегистрирован как инструмент
+2026-06-25 14:19:46.140 | INFO     | core.tool_registry:register_tool:17 - Зарегистрирован инструмент: tester
+2026-06-25 14:19:46.140 | INFO     | core.mcp_server:register_agent_tools:96 - Агент 'tester' зарегистрирован как инструмент
+2026-06-25 14:19:46.140 | INFO     | __main__:main:29 - Сервер запущен на http://0.0.0.0:8000
+2026-06-25 14:19:46.140 | INFO     | __main__:main:30 - Доступные эндпоинты:
+2026-06-25 14:19:46.140 | INFO     | __main__:main:31 -   GET  /          - Информация о сервере
+2026-06-25 14:19:46.140 | INFO     | __main__:main:32 -   GET  /tools     - Список доступных инструментов
+2026-06-25 14:19:46.140 | INFO     | __main__:main:33 -   POST /mcp       - MCP-протокол (универсальный)
+2026-06-25 14:19:46.140 | INFO     | __main__:main:34 -   POST /task      - Отправка задачи оркестратору
+2026-06-25 14:21:16.150 | INFO     | core.orchestrator:__init__:26 - Оркестратор инициализирован
+2026-06-25 14:21:16.152 | INFO     | core.mcp_server:__init__:33 - MCP-сервер инициализирован
+2026-06-25 14:21:16.152 | INFO     | core.tool_registry:register_tool:17 - Зарегистрирован инструмент: analyst
+2026-06-25 14:21:16.152 | INFO     | core.mcp_server:register_agent_tools:96 - Агент 'analyst' зарегистрирован как инструмент
+2026-06-25 14:21:16.152 | INFO     | core.tool_registry:register_tool:17 - Зарегистрирован инструмент: developer
+2026-06-25 14:21:16.152 | INFO     | core.mcp_server:register_agent_tools:96 - Агент 'developer' зарегистрирован как инструмент
+2026-06-25 14:21:16.152 | INFO     | core.tool_registry:register_tool:17 - Зарегистрирован инструмент: tester
+2026-06-25 14:21:16.152 | INFO     | core.mcp_server:register_agent_tools:96 - Агент 'tester' зарегистрирован как инструмент
+2026-06-25 14:21:16.153 | INFO     | __main__:main:29 - Сервер запущен на http://0.0.0.0:8000
+2026-06-25 14:21:16.153 | INFO     | __main__:main:30 - Доступные эндпоинты:
+2026-06-25 14:21:16.153 | INFO     | __main__:main:31 -   GET  /          - Информация о сервере
+2026-06-25 14:21:16.153 | INFO     | __main__:main:32 -   GET  /tools     - Список доступных инструментов
+2026-06-25 14:21:16.153 | INFO     | __main__:main:33 -   POST /mcp       - MCP-протокол (универсальный)
+2026-06-25 14:21:16.153 | INFO     | __main__:main:34 -   POST /task      - Отправка задачи оркестратору
